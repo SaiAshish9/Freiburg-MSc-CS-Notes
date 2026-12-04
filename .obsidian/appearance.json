@@ -1,3 +1,5 @@
 {
-  "showRibbon": true
+  "showRibbon": true,
+  "cssTheme": "",
+  "theme": "obsidian"
 }
