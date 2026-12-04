@@ -6,7 +6,6 @@
       {
         "id": "debb04140efb87ac",
         "type": "tabs",
-        "dimension": 66.78966789667896,
         "children": [
           {
             "id": "7327fa7f650c28c4",
@@ -20,25 +19,6 @@
               },
               "icon": "lucide-file",
               "title": "2. Regularization Of Neural Networks"
-            }
-          }
-        ]
-      },
-      {
-        "id": "23def9e7e131adc6",
-        "type": "tabs",
-        "dimension": 33.210332103321036,
-        "children": [
-          {
-            "id": "f1549cf276a1781c",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "sem 1/Self Study Notes/Machine Learning/Week 7 Neural Networks 2/07 Neural Networks - Part 2.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "07 Neural Networks - Part 2"
             }
           }
         ]
@@ -211,6 +191,7 @@
   },
   "active": "7327fa7f650c28c4",
   "lastOpenFiles": [
+    "Pasted image 20261204164740.png",
     "Pasted image 20261204164124.png",
     "Pasted image 20261204163833.png",
     "Pasted image 20261204163732.png",
@@ -223,7 +204,6 @@
     "Pasted image 20261204161859.png",
     "Pasted image 20261204161843.png",
     "Pasted image 20261204161819.png",
-    "Pasted image 20261204152821.png",
     "sem 1/Self Study Notes/Machine Learning/Week 7 Neural Networks 2/1. Introduction.md",
     "sem 1/Self Study Notes/Machine Learning/Week 6 Neural Networks/1. Introduction.md",
     "sem 1/APIS Germin/Probetest_ practice test.pdf",
